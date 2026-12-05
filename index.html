@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Bansh Kumar — Web Developer & WordPress Developer</title>
+  <meta name="description" content="Bansh Kumar builds modern, responsive websites with HTML, CSS, JavaScript, Bootstrap, PHP and WordPress.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Inter:wght@400;500;600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Lenis smooth-scroll styles -->
+  <link rel="stylesheet" href="https://unpkg.com/lenis@1.3.26/dist/lenis.css">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <!-- CUSTOM CURSOR -->
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-ring" aria-hidden="true"></div>
+
+  <!-- HEADER -->
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+
+      <a href="#home" class="brand magnetic-link" data-cursor="link">
+        BANSH<span>.</span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="#home" class="nav-link is-active magnetic-link" data-cursor="link">Home</a>
+        <a href="#about" class="nav-link magnetic-link" data-cursor="link">About</a>
+        <a href="#services" class="nav-link magnetic-link" data-cursor="link">Services</a>
+        <a href="#work" class="nav-link magnetic-link" data-cursor="link">Work</a>
+        <a href="#contact" class="nav-link magnetic-link" data-cursor="link">Contact</a>
+      </nav>
+
+      <a href="#contact" class="header-cta magnetic-link" data-cursor="button">
+        Let's Talk
+        <span aria-hidden="true">↗</span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mobileMenu" aria-label="Open menu">
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <nav aria-label="Mobile navigation">
+      <a href="#home" class="mobile-nav-link">Home</a>
+      <a href="#work" class="mobile-nav-link">Work</a>
+      <a href="#services" class="mobile-nav-link">Services</a>
+      <a href="#about" class="mobile-nav-link">About</a>
+      <a href="#contact" class="mobile-nav-link">Contact</a>
+    </nav>
+  </div>
+
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero section-dark" id="home">
+      <div class="hero-grid-lines" aria-hidden="true"></div>
+      <div class="hero-glow" aria-hidden="true"></div>
+
+      <div class="hero-inner">
+
+        <div class="hero-copy">
+          <div class="eyebrow hero-eyebrow">
+            <span class="eyebrow-line"></span>
+            Web Developer · WordPress
+          </div>
+
+          <h1 class="hero-title">
+            <span class="hero-line"><span>Websites</span></span>
+            <span class="hero-line"><span>built to look</span></span>
+            <span class="hero-line accent-line"><span>and work better.</span></span>
+          </h1>
+
+          <p class="hero-description">
+            I build modern, responsive and business-focused websites with
+            HTML, CSS, JavaScript, Bootstrap, PHP and WordPress.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#work" class="hero-btn primary magnetic-link" data-cursor="button">
+              <span>View my work</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+
+            <a href="#contact" class="hero-btn secondary magnetic-link" data-cursor="button">
+              <span>Start a project</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+
+          <div class="hero-meta">
+            <span class="meta-pulse"></span>
+            Available for freelance / internship opportunities
+          </div>
+        </div>
+
+
+        <!-- HERO VISUAL -->
+        <div class="hero-visual" data-parallax="0.08">
+
+          <div class="hero-image-wrap" data-cursor="view">
+
+            <!-- Replace with your own image later:
+                 images/hero.jpg
+            -->
+            <img
+              src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1500&q=85"
+              alt="Modern creative workspace"
+              class="hero-image"
+            >
+
+            <div class="hero-image-overlay"></div>
+
+            <div class="hero-image-label">
+              <span>SELECTED / 01</span>
+              <span>WEB / DIGITAL</span>
+            </div>
+
+            <div class="hero-corner hero-corner-tl"></div>
+            <div class="hero-corner hero-corner-tr"></div>
+            <div class="hero-corner hero-corner-bl"></div>
+            <div class="hero-corner hero-corner-br"></div>
+
+          </div>
+
+          <div class="floating-note note-one">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JS</span>
+          </div>
+
+          <div class="floating-note note-two">
+            WordPress
+          </div>
+
+        </div>
+      </div>
+
+      <div class="hero-scroll-hint">
+        <span>Scroll to explore</span>
+        <span class="scroll-arrow">↓</span>
+      </div>
+    </section>
+
+
+    <!-- INTRO STATEMENT -->
+    <section class="statement section-light" id="about">
+      <div class="section-shell">
+
+        <div class="section-label reveal">
+          <span>01</span>
+          <span>ABOUT / APPROACH</span>
+        </div>
+
+        <div class="statement-layout">
+          <h2 class="statement-title reveal">
+            I turn ideas into
+            <span>clear, useful digital experiences.</span>
+          </h2>
+
+          <div class="statement-copy reveal">
+            <p>
+              My focus is simple: create websites that feel polished,
+              communicate clearly and work smoothly across devices.
+            </p>
+            <p>
+              I combine front-end fundamentals with WordPress development
+              to build practical websites for businesses, brands and creators.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- SERVICES -->
+    <section class="services section-dark" id="services">
+      <div class="section-shell">
+
+        <div class="section-label section-label-light reveal">
+          <span>02</span>
+          <span>SERVICES</span>
+        </div>
+
+        <div class="services-heading reveal">
+          <h2>What I build.</h2>
+          <p>Focused services for websites that need clarity, polish and purpose.</p>
+        </div>
+
+        <div class="services-list">
+
+          <a class="service-row magnetic-link reveal" href="#contact" data-cursor="link">
+            <span class="service-number">01</span>
+            <div class="service-main">
+              <h3>Web Development</h3>
+              <div class="service-tags">
+                <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Bootstrap</span>
+              </div>
+            </div>
+            <span class="service-arrow" aria-hidden="true">↗</span>
+          </a>
+
+          <a class="service-row magnetic-link reveal" href="#contact" data-cursor="link">
+            <span class="service-number">02</span>
+            <div class="service-main">
+              <h3>WordPress Development</h3>
+              <div class="service-tags">
+                <span>WordPress</span><span>Elementor</span><span>Custom CSS</span>
+              </div>
+            </div>
+            <span class="service-arrow" aria-hidden="true">↗</span>
+          </a>
+
+          <a class="service-row magnetic-link reveal" href="#contact" data-cursor="link">
+            <span class="service-number">03</span>
+            <div class="service-main">
+              <h3>UI / Web Design</h3>
+              <div class="service-tags">
+                <span>Layout</span><span>Typography</span><span>Responsive</span>
+              </div>
+            </div>
+            <span class="service-arrow" aria-hidden="true">↗</span>
+          </a>
+
+          <a class="service-row magnetic-link reveal" href="#contact" data-cursor="link">
+            <span class="service-number">04</span>
+            <div class="service-main">
+              <h3>Landing Pages</h3>
+              <div class="service-tags">
+                <span>Conversion</span><span>CTA</span><span>Performance</span>
+              </div>
+            </div>
+            <span class="service-arrow" aria-hidden="true">↗</span>
+          </a>
+
+          <a class="service-row magnetic-link reveal" href="#contact" data-cursor="link">
+            <span class="service-number">05</span>
+            <div class="service-main">
+              <h3>Website Optimization</h3>
+              <div class="service-tags">
+                <span>Responsive</span><span>Basic SEO</span><span>UX</span>
+              </div>
+            </div>
+            <span class="service-arrow" aria-hidden="true">↗</span>
+          </a>
+
+          <a class="service-row magnetic-link reveal" href="#contact" data-cursor="link">
+            <span class="service-number">06</span>
+            <div class="service-main">
+              <h3>AI-Assisted Development</h3>
+              <div class="service-tags">
+                <span>Research</span><span>Debugging</span><span>Workflow</span>
+              </div>
+            </div>
+            <span class="service-arrow" aria-hidden="true">↗</span>
+          </a>
+
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- WORK -->
+    <section class="work section-light" id="work">
+      <div class="section-shell">
+
+        <div class="section-label reveal">
+          <span>03</span>
+          <span>SELECTED WORK</span>
+        </div>
+
+        <div class="work-heading reveal">
+          <h2>Things I've built.</h2>
+          <p>
+            A selection of real projects with different goals, visual systems and technologies.
+          </p>
+        </div>
+
+
+        <div class="project-list">
+
+          <article class="project reveal" data-cursor="view">
+            <a href="#" class="project-media" aria-label="Open Al Zayed project">
+              <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1800&q=85" alt="Architectural structure project" loading="lazy">
+              <span class="project-view">VIEW</span>
+            </a>
+
+            <div class="project-info">
+              <div class="project-index">01 / 04</div>
+              <div>
+                <p class="project-category">WORDPRESS · ELEMENTOR</p>
+                <h3>Al Zayed</h3>
+                <p class="project-description">
+                  A premium corporate website for tensile structures, shelters and specialized solutions.
+                </p>
+              </div>
+              <a href="#" class="text-link magnetic-link" data-cursor="link">
+                View project <span>↗</span>
+              </a>
+            </div>
+          </article>
+
+
+          <article class="project project-reverse reveal" data-cursor="view">
+            <a href="#" class="project-media" aria-label="Open FunQro project">
+              <img src="https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&w=1800&q=85" alt="Event venue project" loading="lazy">
+              <span class="project-view">VIEW</span>
+            </a>
+
+            <div class="project-info">
+              <div class="project-index">02 / 04</div>
+              <div>
+                <p class="project-category">WORDPRESS · ELEMENTOR</p>
+                <h3>FunQro Events</h3>
+                <p class="project-description">
+                  A focused event-management website designed around clear services, locations and calls to action.
+                </p>
+              </div>
+              <a href="#" class="text-link magnetic-link" data-cursor="link">
+                View project <span>↗</span>
+              </a>
+            </div>
+          </article>
+
+
+          <article class="project reveal" data-cursor="view">
+            <a href="#" class="project-media" aria-label="Open Nexora Studio project">
+              <img src="https://images.unsplash.com/photo-1558655146-d09347e92766?auto=format&fit=crop&w=1800&q=85" alt="Creative digital design project" loading="lazy">
+              <span class="project-view">VIEW</span>
+            </a>
+
+            <div class="project-info">
+              <div class="project-index">03 / 04</div>
+              <div>
+                <p class="project-category">HTML · CSS · JAVASCRIPT · GSAP</p>
+                <h3>Nexora Studio</h3>
+                <p class="project-description">
+                  A creative developer portfolio focused on typography, motion and a premium digital-studio feel.
+                </p>
+              </div>
+              <a href="#" class="text-link magnetic-link" data-cursor="link">
+                View project <span>↗</span>
+              </a>
+            </div>
+          </article>
+
+
+          <article class="project project-reverse reveal" data-cursor="view">
+            <a href="#" class="project-media" aria-label="Open Ember and Flame project">
+              <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1800&q=85" alt="Luxury restaurant project" loading="lazy">
+              <span class="project-view">VIEW</span>
+            </a>
+
+            <div class="project-info">
+              <div class="project-index">04 / 04</div>
+              <div>
+                <p class="project-category">HTML · CSS · JAVASCRIPT · BOOTSTRAP</p>
+                <h3>Ember &amp; Flame</h3>
+                <p class="project-description">
+                  A luxury restaurant experience built around visual storytelling, editorial typography and strong atmosphere.
+                </p>
+              </div>
+              <a href="#" class="text-link magnetic-link" data-cursor="link">
+                View project <span>↗</span>
+              </a>
+            </div>
+          </article>
+
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- MARQUEE -->
+    <section class="marquee-section section-dark" aria-label="Technology stack">
+      <div class="marquee-track">
+        <span>HTML5</span><i>✦</i>
+        <span>CSS3</span><i>✦</i>
+        <span>JAVASCRIPT</span><i>✦</i>
+        <span>BOOTSTRAP</span><i>✦</i>
+        <span>WORDPRESS</span><i>✦</i>
+        <span>ELEMENTOR</span><i>✦</i>
+        <span>GSAP</span><i>✦</i>
+        <span>AI WORKFLOW</span><i>✦</i>
+        <span>HTML5</span><i>✦</i>
+        <span>CSS3</span><i>✦</i>
+        <span>JAVASCRIPT</span><i>✦</i>
+        <span>BOOTSTRAP</span><i>✦</i>
+        <span>WORDPRESS</span><i>✦</i>
+        <span>ELEMENTOR</span><i>✦</i>
+        <span>GSAP</span><i>✦</i>
+        <span>AI WORKFLOW</span><i>✦</i>
+      </div>
+    </section>
+
+
+    <!-- CONTACT -->
+    <section class="contact section-light" id="contact">
+      <div class="section-shell">
+
+        <div class="section-label reveal">
+          <span>04</span>
+          <span>CONTACT</span>
+        </div>
+
+        <div class="contact-grid">
+
+          <div class="contact-copy reveal">
+            <p class="contact-kicker">HAVE A PROJECT IN MIND?</p>
+            <h2>Let's make something meaningful.</h2>
+            <p>
+              Tell me what you're building, what you need and where you want to take it.
+            </p>
+
+            <div class="contact-details">
+              <a href="mailto:your-email@example.com" class="contact-detail magnetic-link" data-cursor="link">
+                <span>Email</span>
+                <strong>your-email@example.com</strong>
+              </a>
+
+              <a href="#" class="contact-detail magnetic-link" data-cursor="link">
+                <span>LinkedIn</span>
+                <strong>/in/your-profile</strong>
+              </a>
+            </div>
+          </div>
+
+
+          <form class="contact-form reveal" id="contactForm">
+
+            <label>
+              <span>Name</span>
+              <input type="text" name="name" placeholder="Your name" autocomplete="name" required>
+            </label>
+
+            <label>
+              <span>Email</span>
+              <input type="email" name="email" placeholder="you@example.com" autocomplete="email" required>
+            </label>
+
+            <label>
+              <span>Project type</span>
+              <select name="project">
+                <option value="">Select one</option>
+                <option>WordPress Website</option>
+                <option>Custom Website</option>
+                <option>Landing Page</option>
+                <option>UI / Web Design</option>
+                <option>Website Improvement</option>
+              </select>
+            </label>
+
+            <label>
+              <span>Message</span>
+              <textarea name="message" placeholder="Tell me a little about your project" rows="6" required></textarea>
+            </label>
+
+            <button type="submit" class="submit-btn magnetic-link" data-cursor="button">
+              <span>Send message</span>
+              <span aria-hidden="true">↗</span>
+            </button>
+
+            <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+          </form>
+
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- FOOTER -->
+  <footer class="site-footer section-dark">
+    <div class="footer-shell">
+
+      <div class="footer-top">
+        <a href="#home" class="footer-brand magnetic-link" data-cursor="link">
+          BANSH<span>.</span>
+        </a>
+
+        <p>
+          Web Developer &amp; WordPress Developer.
+          Building useful, modern digital experiences.
+        </p>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© <span id="year"></span> Bansh Kumar</span>
+        <div>
+          <a href="#home" class="magnetic-link" data-cursor="link">Back to top ↑</a>
+        </div>
+      </div>
+
+    </div>
+  </footer>
+
+
+  <!-- GSAP + ScrollTrigger -->
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+
+  <!-- Lenis -->
+  <script src="https://unpkg.com/lenis@1.3.26/dist/lenis.min.js"></script>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
