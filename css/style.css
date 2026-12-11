@@ -406,20 +406,21 @@ body.cursor-button .cursor-dot {
 
 .hero {
   position: relative;
-  min-height: 100svh;
+  min-height: 100%;
   display: flex;
   align-items: center;
   padding: 156px 0 0;
   overflow: hidden;
 }
-
+.container {
+    max-width: 1400px;
+    margin: 0 auto;
+}
 .hero-inner {
-  width: min(var(--container), calc(100% - 72px));
-  margin-inline: auto;
   display: grid;
   grid-template-columns: minmax(0, 1.08fr) minmax(340px, 0.92fr);
   gap: 90px;
-  align-items: center;
+  align-items: end;
   position: relative;
   z-index: 2;
 }
@@ -611,15 +612,10 @@ body.page-ready .hero-line > span {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  transform: scale(1.08);
   filter: grayscale(0.15) contrast(1.02);
   transition:
     transform 1.3s var(--ease),
     filter 0.8s ease;
-}
-
-body.page-ready .hero-image {
-  transform: scale(1);
 }
 
 .hero-image-label {

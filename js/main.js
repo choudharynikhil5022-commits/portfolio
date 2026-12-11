@@ -116,20 +116,34 @@ document.addEventListener("DOMContentLoaded", () => {
       );
     });
 
-    /* Hero visual movement */
+    /* HERO IMAGE — HORIZONTAL MOUSE MOVEMENT */
     const heroVisual = document.querySelector(".hero-visual");
+    const heroSection = document.querySelector(".hero");
 
-    if (heroVisual) {
-      gsap.to(heroVisual, {
-        yPercent: 8,
-        ease: "none",
-        scrollTrigger: {
-          trigger: ".hero",
-          start: "top top",
-          end: "bottom top",
-          scrub: true
-        }
+    if (heroVisual && heroSection && !isTouchDevice) {
+
+      const moveX = gsap.quickTo(heroVisual, "x", {
+        duration: 1,
+        ease: "power2.out"
       });
+
+      heroSection.addEventListener("mousemove", (event) => {
+
+        const rect = heroSection.getBoundingClientRect();
+
+        const mouseX = event.clientX - rect.left;
+        const centerX = rect.width / 2;
+
+        const movement = ((mouseX - centerX) / centerX) * 20;
+
+        moveX(movement);
+
+      });
+
+      heroSection.addEventListener("mouseleave", () => {
+        moveX(0);
+      });
+
     }
 
     /* Hero glow */
