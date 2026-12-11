@@ -1,5 +1,5 @@
 /* =========================================================
-   BANSH PREMIUM PORTFOLIO — MAIN JS
+   NIKHIL PREMIUM PORTFOLIO — MAIN JS
    1. Lenis smooth scroll
    2. GSAP + ScrollTrigger
    3. Custom cursor
