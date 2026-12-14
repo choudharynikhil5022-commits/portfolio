@@ -222,7 +222,7 @@ body.cursor-button .cursor-dot {
 
 .site-header.scrolled {
   padding-top: 12px;
-  background: rgba(11, 11, 11, 0.82);
+  background: rgb(236 55 55 / 50%);
   border-color: var(--line-dark);
   backdrop-filter: blur(14px);
   -webkit-backdrop-filter: blur(14px);
